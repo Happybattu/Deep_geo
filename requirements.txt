@@ -1,4 +1,9 @@
 streamlit
 feedparser
 yfinance
+panda
 pandas
+numpy 
+requests 
+textblob 
+streamlit-autorefresh
